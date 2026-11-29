@@ -129,11 +129,11 @@
   "repo_meta": {
     "archived": false,
     "default_branch": "dev",
-    "forks": 3939,
+    "forks": 3945,
     "license": "MIT",
-    "open_issues": 88,
-    "pushed_at": "2026-11-28T13:00:24Z",
-    "stars": 37990
+    "open_issues": 96,
+    "pushed_at": "2026-11-29T11:34:38Z",
+    "stars": 38018
   },
   "screenshot": {
     "commit": "58600ad642c26dbc7049bbc218f6c82d85e15afb",
