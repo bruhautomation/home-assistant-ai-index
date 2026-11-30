@@ -1,6 +1,6 @@
 {
   "id": "amazon-rekognition",
-  "in_hacs_default": true,
+  "in_hacs_default": false,
   "latest_release": {
     "published_at": "2021-12-26T07:50:05Z",
     "tag": "v3.2"
