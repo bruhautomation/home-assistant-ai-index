@@ -1,14 +1,14 @@
 {
   "addon": {
     "apparmor_profile": false,
-    "commit": "d812da545d64c8f4f2a0ed8ec265e4556c1ca955",
+    "commit": "936fa57334ea784dc2aa75a0c02ac5a3e2136915",
     "config_path": "openwakeword/config.yaml",
     "path": "openwakeword",
     "permissions": [
       {
         "description": "mapped Home Assistant folders",
         "evidence": {
-          "commit": "d812da545d64c8f4f2a0ed8ec265e4556c1ca955",
+          "commit": "936fa57334ea784dc2aa75a0c02ac5a3e2136915",
           "line": 15,
           "path": "openwakeword/config.yaml",
           "repo": "home-assistant/addons"
