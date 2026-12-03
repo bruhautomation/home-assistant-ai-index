@@ -11,7 +11,7 @@
     ],
     "domain": "mistral_conversation",
     "evidence": {
-      "commit": "d032590fa69885b8f0cf27947d9ce7105214d830",
+      "commit": "0250ae4b3de30b73420b09d729acaedf99d10cf5",
       "line": 11,
       "path": "custom_components/mistral_conversation/manifest.json",
       "repo": "Elijaht-dev/mistralai-conversation"
@@ -29,9 +29,9 @@
     "default_branch": "main",
     "forks": 0,
     "license": "MIT",
-    "open_issues": 6,
-    "pushed_at": "2026-11-28T14:13:08Z",
+    "open_issues": 4,
+    "pushed_at": "2026-12-02T10:04:30Z",
     "stars": 18
   },
-  "sha": "d032590fa69885b8f0cf27947d9ce7105214d830"
+  "sha": "0250ae4b3de30b73420b09d729acaedf99d10cf5"
 }

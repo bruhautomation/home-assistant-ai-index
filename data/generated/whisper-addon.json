@@ -1,14 +1,14 @@
 {
   "addon": {
     "apparmor_profile": false,
-    "commit": "936fa57334ea784dc2aa75a0c02ac5a3e2136915",
+    "commit": "fa561567d65f4c2e454aa76460a880edfb3449e1",
     "config_path": "whisper/config.yaml",
     "path": "whisper",
     "permissions": [
       {
         "description": "mapped Home Assistant folders",
         "evidence": {
-          "commit": "936fa57334ea784dc2aa75a0c02ac5a3e2136915",
+          "commit": "fa561567d65f4c2e454aa76460a880edfb3449e1",
           "line": 14,
           "path": "whisper/config.yaml",
           "repo": "home-assistant/addons"
@@ -39,7 +39,7 @@
     "license": "MIT",
     "open_issues": 16,
     "pushed_at": "2026-11-19T20:48:46Z",
-    "stars": 420
+    "stars": 421
   },
   "sha": "1c407106530e09fc8f2477e4ae4cf86480fd6256"
 }

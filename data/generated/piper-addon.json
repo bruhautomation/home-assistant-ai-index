@@ -1,14 +1,14 @@
 {
   "addon": {
     "apparmor_profile": false,
-    "commit": "936fa57334ea784dc2aa75a0c02ac5a3e2136915",
+    "commit": "fa561567d65f4c2e454aa76460a880edfb3449e1",
     "config_path": "piper/config.yaml",
     "path": "piper",
     "permissions": [
       {
         "description": "web UI through authenticated ingress",
         "evidence": {
-          "commit": "936fa57334ea784dc2aa75a0c02ac5a3e2136915",
+          "commit": "fa561567d65f4c2e454aa76460a880edfb3449e1",
           "line": 17,
           "path": "piper/config.yaml",
           "repo": "home-assistant/addons"
@@ -19,7 +19,7 @@
       {
         "description": "mapped Home Assistant folders",
         "evidence": {
-          "commit": "936fa57334ea784dc2aa75a0c02ac5a3e2136915",
+          "commit": "fa561567d65f4c2e454aa76460a880edfb3449e1",
           "line": 15,
           "path": "piper/config.yaml",
           "repo": "home-assistant/addons"
