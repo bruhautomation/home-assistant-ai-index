@@ -2,8 +2,8 @@
   "id": "azure-openai-conversation",
   "in_hacs_default": true,
   "latest_release": {
-    "published_at": "2026-11-06T11:31:01Z",
-    "tag": "v5.1.0"
+    "published_at": "2026-12-03T20:06:05Z",
+    "tag": "v5.2.0"
   },
   "manifest": {
     "detected_providers": [
@@ -11,7 +11,7 @@
     ],
     "domain": "azure_openai_conversation",
     "evidence": {
-      "commit": "5d7067e3e61a698f85dbe6d8b405a2d81f7999c2",
+      "commit": "261e40a24405fc231ffe03b795826c564a89ec74",
       "line": 12,
       "path": "custom_components/azure_openai_conversation/manifest.json",
       "repo": "joselcaguilar/azure-openai-ha"
@@ -21,7 +21,7 @@
     "requirements": [
       "openai>=3.26.0,<4.0.0"
     ],
-    "version": "2026.11.0"
+    "version": "2026.12.0"
   },
   "repo": "joselcaguilar/azure-openai-ha",
   "repo_meta": {
@@ -29,14 +29,14 @@
     "default_branch": "main",
     "forks": 30,
     "license": "MIT",
-    "open_issues": 2,
-    "pushed_at": "2026-11-26T18:19:26Z",
+    "open_issues": 0,
+    "pushed_at": "2026-12-03T20:06:05Z",
     "stars": 76
   },
   "screenshot": {
-    "commit": "5d7067e3e61a698f85dbe6d8b405a2d81f7999c2",
+    "commit": "261e40a24405fc231ffe03b795826c564a89ec74",
     "source": "readme",
     "url": "https://i.imgur.com/v2T6P4w.png"
   },
-  "sha": "5d7067e3e61a698f85dbe6d8b405a2d81f7999c2"
+  "sha": "261e40a24405fc231ffe03b795826c564a89ec74"
 }
