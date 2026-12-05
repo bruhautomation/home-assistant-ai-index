@@ -1,14 +1,14 @@
 {
   "addon": {
     "apparmor_profile": false,
-    "commit": "2468cada8d0d772c30806359e624f3bebfa25ff8",
+    "commit": "17dc150c7e0cffd771dc5cbfbd0ea12c86fcaec2",
     "config_path": "piper/config.yaml",
     "path": "piper",
     "permissions": [
       {
         "description": "web UI through authenticated ingress",
         "evidence": {
-          "commit": "2468cada8d0d772c30806359e624f3bebfa25ff8",
+          "commit": "17dc150c7e0cffd771dc5cbfbd0ea12c86fcaec2",
           "line": 17,
           "path": "piper/config.yaml",
           "repo": "home-assistant/addons"
@@ -19,7 +19,7 @@
       {
         "description": "mapped Home Assistant folders",
         "evidence": {
-          "commit": "2468cada8d0d772c30806359e624f3bebfa25ff8",
+          "commit": "17dc150c7e0cffd771dc5cbfbd0ea12c86fcaec2",
           "line": 15,
           "path": "piper/config.yaml",
           "repo": "home-assistant/addons"
@@ -41,12 +41,12 @@
       ],
       "value": 7
     },
-    "version": "2.5.4"
+    "version": "2.5.5"
   },
   "id": "piper-addon",
   "latest_release": {
-    "published_at": "2026-11-17T20:48:46Z",
-    "tag": "v2.5.4"
+    "published_at": "2026-12-04T17:15:13Z",
+    "tag": "v2.5.5"
   },
   "repo": "rhasspy/wyoming-piper",
   "repo_meta": {
@@ -54,9 +54,9 @@
     "default_branch": "main",
     "forks": 67,
     "license": "MIT",
-    "open_issues": 4,
-    "pushed_at": "2026-11-17T20:38:55Z",
+    "open_issues": 3,
+    "pushed_at": "2026-12-04T17:01:42Z",
     "stars": 231
   },
-  "sha": "0ed34210e8c6f73f39c0d725ffb020f73b4fd312"
+  "sha": "253d50c7a1cb9139b5df1d43eb45fd766e660bf0"
 }

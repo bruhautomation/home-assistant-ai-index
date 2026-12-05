@@ -6,7 +6,7 @@
     ],
     "domain": "openai_conversation",
     "evidence": {
-      "commit": "b633f49432d1a85617e58d8dc0c1b9fa207952fe",
+      "commit": "c59afd2716e0e0db8f0239afd2b58efa0409a811",
       "line": 12,
       "path": "homeassistant/components/openai_conversation/manifest.json",
       "repo": "home-assistant/core"
@@ -22,11 +22,11 @@
   "repo_meta": {
     "archived": false,
     "default_branch": "dev",
-    "forks": 39450,
+    "forks": 39467,
     "license": "Apache-2.0",
-    "open_issues": 3840,
-    "pushed_at": "2026-12-04T04:13:40Z",
-    "stars": 92704
+    "open_issues": 3912,
+    "pushed_at": "2026-12-05T13:05:28Z",
+    "stars": 92726
   },
-  "sha": "b633f49432d1a85617e58d8dc0c1b9fa207952fe"
+  "sha": "c59afd2716e0e0db8f0239afd2b58efa0409a811"
 }

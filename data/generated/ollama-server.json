@@ -1,18 +1,18 @@
 {
   "id": "ollama-server",
   "latest_release": {
-    "published_at": "2026-11-28T23:06:39Z",
-    "tag": "v0.40.20"
+    "published_at": "2026-12-04T03:20:31Z",
+    "tag": "v0.40.21"
   },
   "repo": "ollama/ollama",
   "repo_meta": {
     "archived": false,
     "default_branch": "main",
-    "forks": 19378,
+    "forks": 19410,
     "license": "MIT",
-    "open_issues": 4935,
-    "pushed_at": "2026-12-04T04:24:54Z",
-    "stars": 189042
+    "open_issues": 4972,
+    "pushed_at": "2026-12-05T03:00:09Z",
+    "stars": 189201
   },
-  "sha": "e0e730131950d51c7a75b4381237212d9d1652e1"
+  "sha": "5823000cfc7ce4f4d30b291503eeedd0441a9510"
 }
