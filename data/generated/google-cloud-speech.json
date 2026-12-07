@@ -3,7 +3,7 @@
   "manifest": {
     "domain": "google_cloud",
     "evidence": {
-      "commit": "bd63c176df91be28807d4fdea6f09ebba1178bfa",
+      "commit": "a1524c3fbad156d912176759709504d7b2a2b6eb",
       "line": 11,
       "path": "homeassistant/components/google_cloud/manifest.json",
       "repo": "home-assistant/core"
@@ -21,11 +21,11 @@
   "repo_meta": {
     "archived": false,
     "default_branch": "dev",
-    "forks": 39477,
+    "forks": 39497,
     "license": "Apache-2.0",
-    "open_issues": 3944,
-    "pushed_at": "2026-12-06T13:19:17Z",
-    "stars": 92768
+    "open_issues": 4051,
+    "pushed_at": "2026-12-07T15:31:34Z",
+    "stars": 92767
   },
-  "sha": "bd63c176df91be28807d4fdea6f09ebba1178bfa"
+  "sha": "a1524c3fbad156d912176759709504d7b2a2b6eb"
 }

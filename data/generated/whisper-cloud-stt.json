@@ -8,7 +8,7 @@
   "manifest": {
     "domain": "openai_whisper_cloud",
     "evidence": {
-      "commit": "f40652a7f99e9ef0f36493f8e17c0c976ac497c0",
+      "commit": "85dcda56fbd85906519be3062d73624b2baceae4",
       "line": 9,
       "path": "custom_components/openai_whisper_cloud/manifest.json",
       "repo": "fabio-garavini/ha-openai-whisper-stt-api"
@@ -24,9 +24,9 @@
     "default_branch": "main",
     "forks": 19,
     "license": "AGPL-3.0",
-    "open_issues": 1,
-    "pushed_at": "2026-10-26T15:11:25Z",
+    "open_issues": 2,
+    "pushed_at": "2026-12-06T16:58:23Z",
     "stars": 116
   },
-  "sha": "f40652a7f99e9ef0f36493f8e17c0c976ac497c0"
+  "sha": "85dcda56fbd85906519be3062d73624b2baceae4"
 }

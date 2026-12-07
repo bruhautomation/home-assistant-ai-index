@@ -1,14 +1,14 @@
 {
   "addon": {
     "apparmor_profile": false,
-    "commit": "17dc150c7e0cffd771dc5cbfbd0ea12c86fcaec2",
+    "commit": "d4f0c55c16db43634d41643e1fa4b9466c286e58",
     "config_path": "assist_microphone/config.yaml",
     "path": "assist_microphone",
     "permissions": [
       {
         "description": "Supervisor API access",
         "evidence": {
-          "commit": "17dc150c7e0cffd771dc5cbfbd0ea12c86fcaec2",
+          "commit": "d4f0c55c16db43634d41643e1fa4b9466c286e58",
           "line": 8,
           "path": "assist_microphone/config.yaml",
           "repo": "home-assistant/addons"
@@ -19,7 +19,7 @@
       {
         "description": "mapped Home Assistant folders",
         "evidence": {
-          "commit": "17dc150c7e0cffd771dc5cbfbd0ea12c86fcaec2",
+          "commit": "d4f0c55c16db43634d41643e1fa4b9466c286e58",
           "line": 15,
           "path": "assist_microphone/config.yaml",
           "repo": "home-assistant/addons"
@@ -32,7 +32,7 @@
       {
         "description": "audio subsystem access",
         "evidence": {
-          "commit": "17dc150c7e0cffd771dc5cbfbd0ea12c86fcaec2",
+          "commit": "d4f0c55c16db43634d41643e1fa4b9466c286e58",
           "line": 41,
           "path": "assist_microphone/config.yaml",
           "repo": "home-assistant/addons"
@@ -56,8 +56,8 @@
     "forks": 1874,
     "license": "Apache-2.0",
     "open_issues": 4,
-    "pushed_at": "2026-12-04T17:16:55Z",
+    "pushed_at": "2026-12-07T13:11:04Z",
     "stars": 2286
   },
-  "sha": "17dc150c7e0cffd771dc5cbfbd0ea12c86fcaec2"
+  "sha": "d4f0c55c16db43634d41643e1fa4b9466c286e58"
 }

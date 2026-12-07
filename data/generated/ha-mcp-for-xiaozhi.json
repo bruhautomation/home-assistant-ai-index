@@ -8,7 +8,7 @@
   "manifest": {
     "domain": "ws_mcp_server",
     "evidence": {
-      "commit": "33caab3f93d78d0074e8eb9135d9d4d70642affc",
+      "commit": "37ad690b05d41dea015179efe5bc545cceca2439",
       "line": 15,
       "path": "custom_components/ws_mcp_server/manifest.json",
       "repo": "c1pher-cn/ha-mcp-for-xiaozhi"
@@ -27,9 +27,9 @@
     "default_branch": "main",
     "forks": 61,
     "license": "MIT",
-    "open_issues": 1,
-    "pushed_at": "2026-11-24T11:21:38Z",
+    "open_issues": 0,
+    "pushed_at": "2026-12-07T11:15:16Z",
     "stars": 290
   },
-  "sha": "33caab3f93d78d0074e8eb9135d9d4d70642affc"
+  "sha": "37ad690b05d41dea015179efe5bc545cceca2439"
 }
