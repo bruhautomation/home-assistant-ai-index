@@ -1,15 +1,15 @@
 {
   "addon": {
     "apparmor_profile": false,
-    "commit": "d4f0c55c16db43634d41643e1fa4b9466c286e58",
+    "commit": "d5bc0dc8506c05498d18fb7135249d8579ece54b",
     "config_path": "whisper/config.yaml",
     "path": "whisper",
     "permissions": [
       {
         "description": "mapped Home Assistant folders",
         "evidence": {
-          "commit": "d4f0c55c16db43634d41643e1fa4b9466c286e58",
-          "line": 15,
+          "commit": "d5bc0dc8506c05498d18fb7135249d8579ece54b",
+          "line": 16,
           "path": "whisper/config.yaml",
           "repo": "home-assistant/addons"
         },
@@ -24,12 +24,12 @@
       "breakdown": [],
       "value": 5
     },
-    "version": "3.7.1"
+    "version": "3.8.0"
   },
   "id": "whisper-addon",
   "latest_release": {
-    "published_at": "2026-12-04T15:01:46Z",
-    "tag": "v3.10.1"
+    "published_at": "2026-12-07T18:16:29Z",
+    "tag": "v3.11.1"
   },
   "repo": "rhasspy/wyoming-faster-whisper",
   "repo_meta": {
@@ -37,9 +37,9 @@
     "default_branch": "main",
     "forks": 129,
     "license": "MIT",
-    "open_issues": 16,
-    "pushed_at": "2026-12-04T19:00:54Z",
-    "stars": 422
+    "open_issues": 14,
+    "pushed_at": "2026-12-08T15:38:55Z",
+    "stars": 423
   },
-  "sha": "13b03cf9899c334664068fddb07932f4549c270b"
+  "sha": "4b9ee898e7eacf8ab6e01232574fda73da9dcc6f"
 }
