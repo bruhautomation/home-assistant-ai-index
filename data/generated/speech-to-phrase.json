@@ -1,14 +1,14 @@
 {
   "addon": {
     "apparmor_profile": false,
-    "commit": "d5bc0dc8506c05498d18fb7135249d8579ece54b",
+    "commit": "719a97d27efc0ab92a757f3d6639a1b61b1d6c7f",
     "config_path": "speech_to_phrase/config.yaml",
     "path": "speech_to_phrase",
     "permissions": [
       {
         "description": "Home Assistant API access",
         "evidence": {
-          "commit": "d5bc0dc8506c05498d18fb7135249d8579ece54b",
+          "commit": "719a97d27efc0ab92a757f3d6639a1b61b1d6c7f",
           "line": 17,
           "path": "speech_to_phrase/config.yaml",
           "repo": "home-assistant/addons"
@@ -19,7 +19,7 @@
       {
         "description": "mapped Home Assistant folders",
         "evidence": {
-          "commit": "d5bc0dc8506c05498d18fb7135249d8579ece54b",
+          "commit": "719a97d27efc0ab92a757f3d6639a1b61b1d6c7f",
           "line": 13,
           "path": "speech_to_phrase/config.yaml",
           "repo": "home-assistant/addons"
@@ -48,8 +48,8 @@
     "default_branch": "main",
     "forks": 74,
     "license": "Apache-2.0",
-    "open_issues": 90,
-    "pushed_at": "2026-11-16T14:56:45Z",
+    "open_issues": 91,
+    "pushed_at": "2026-12-08T16:58:55Z",
     "stars": 368
   },
   "sha": "3b24168b6c0dcc035dccd391113706ce479d835f"

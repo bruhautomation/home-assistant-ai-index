@@ -179,16 +179,16 @@
   "repo_meta": {
     "archived": false,
     "default_branch": "main",
-    "forks": 219,
+    "forks": 220,
     "license": "NOASSERTION",
-    "open_issues": 238,
-    "pushed_at": "2026-12-08T01:15:04Z",
-    "stars": 2516
+    "open_issues": 239,
+    "pushed_at": "2026-12-09T16:32:00Z",
+    "stars": 2523
   },
   "screenshot": {
-    "commit": "ee9707bf914252ab05c0221951460618f7e1f5f6",
+    "commit": "0df23bf206609ce264e41a2ede191b7d830cbeff",
     "source": "readme",
-    "url": "https://raw.githubusercontent.com/tphakala/birdnet-go/ee9707bf914252ab05c0221951460618f7e1f5f6/doc/BirdNET-Go-dashboard.webp"
+    "url": "https://raw.githubusercontent.com/tphakala/birdnet-go/0df23bf206609ce264e41a2ede191b7d830cbeff/doc/BirdNET-Go-dashboard.webp"
   },
-  "sha": "ee9707bf914252ab05c0221951460618f7e1f5f6"
+  "sha": "0df23bf206609ce264e41a2ede191b7d830cbeff"
 }
