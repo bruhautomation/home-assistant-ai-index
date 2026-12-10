@@ -2,8 +2,8 @@
   "id": "home-generative-agent",
   "in_hacs_default": true,
   "latest_release": {
-    "published_at": "2026-12-06T16:07:29Z",
-    "tag": "v3.46.1"
+    "published_at": "2026-12-10T14:08:02Z",
+    "tag": "v3.46.2"
   },
   "manifest": {
     "detected_providers": [
@@ -12,7 +12,7 @@
     ],
     "domain": "home_generative_agent",
     "evidence": {
-      "commit": "f1597142cceb99cc917990c71f06dbff890bc857",
+      "commit": "11615825f970ed3fb0e75d848e18cf8bc6214181",
       "line": 22,
       "path": "custom_components/home_generative_agent/manifest.json",
       "repo": "goruck/home-generative-agent"
@@ -36,7 +36,8 @@
       "langchain-google-genai>=3.1.0,<4",
       "langchain-anthropic>=1.7.10,<2",
       "anthropic>=0.125.0,<3",
-      "sentence-stream>=1.3.0,<1.4"
+      "sentence-stream>=1.3.0,<1.4",
+      "websockets>=15.0.1"
     ],
     "version": "3.46.0"
   },
@@ -47,13 +48,13 @@
     "forks": 74,
     "license": "MIT",
     "open_issues": 30,
-    "pushed_at": "2026-12-09T14:18:42Z",
-    "stars": 390
+    "pushed_at": "2026-12-10T19:31:10Z",
+    "stars": 391
   },
   "screenshot": {
-    "commit": "f1597142cceb99cc917990c71f06dbff890bc857",
+    "commit": "11615825f970ed3fb0e75d848e18cf8bc6214181",
     "source": "readme",
-    "url": "https://raw.githubusercontent.com/goruck/home-generative-agent/f1597142cceb99cc917990c71f06dbff890bc857/assets/create_automation.gif"
+    "url": "https://raw.githubusercontent.com/goruck/home-generative-agent/11615825f970ed3fb0e75d848e18cf8bc6214181/assets/create_automation.gif"
   },
-  "sha": "f1597142cceb99cc917990c71f06dbff890bc857"
+  "sha": "11615825f970ed3fb0e75d848e18cf8bc6214181"
 }
