@@ -3,7 +3,7 @@
   "manifest": {
     "domain": "mcp_server",
     "evidence": {
-      "commit": "90965000d71f655ebe5c3338da39760627fd3aac",
+      "commit": "9ba0e68804fa5653c1537298a0ebc8512d57bcbb",
       "line": 10,
       "path": "homeassistant/components/mcp_server/manifest.json",
       "repo": "home-assistant/core"
@@ -21,11 +21,11 @@
   "repo_meta": {
     "archived": false,
     "default_branch": "dev",
-    "forks": 39533,
+    "forks": 39545,
     "license": "Apache-2.0",
-    "open_issues": 4156,
-    "pushed_at": "2026-12-13T18:24:40Z",
-    "stars": 92844
+    "open_issues": 4016,
+    "pushed_at": "2026-12-14T20:34:48Z",
+    "stars": 92866
   },
-  "sha": "90965000d71f655ebe5c3338da39760627fd3aac"
+  "sha": "9ba0e68804fa5653c1537298a0ebc8512d57bcbb"
 }
