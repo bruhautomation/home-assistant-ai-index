@@ -2,13 +2,13 @@
   "id": "whisper-cloud-stt",
   "in_hacs_default": true,
   "latest_release": {
-    "published_at": "2026-12-10T18:22:22Z",
-    "tag": "3.1.2"
+    "published_at": "2026-12-16T06:17:06Z",
+    "tag": "3.2.0"
   },
   "manifest": {
     "domain": "openai_whisper_cloud",
     "evidence": {
-      "commit": "c8f6be690b39f6a843c79a3ccdcb2df99d21c61a",
+      "commit": "8ac82ebe7d0629765547c9b914b062ea8e02cc80",
       "line": 9,
       "path": "custom_components/openai_whisper_cloud/manifest.json",
       "repo": "fabio-garavini/ha-openai-whisper-stt-api"
@@ -16,7 +16,7 @@
     "iot_class": "cloud_polling",
     "name": "Whisper Cloud",
     "requirements": [],
-    "version": "3.1.1"
+    "version": "3.2.0"
   },
   "repo": "fabio-garavini/ha-openai-whisper-stt-api",
   "repo_meta": {
@@ -25,8 +25,8 @@
     "forks": 19,
     "license": "AGPL-3.0",
     "open_issues": 3,
-    "pushed_at": "2026-12-10T18:22:21Z",
+    "pushed_at": "2026-12-16T06:17:05Z",
     "stars": 117
   },
-  "sha": "c8f6be690b39f6a843c79a3ccdcb2df99d21c61a"
+  "sha": "8ac82ebe7d0629765547c9b914b062ea8e02cc80"
 }

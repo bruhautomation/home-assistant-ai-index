@@ -1,7 +1,38 @@
 {
   "api_authenticated": true,
-  "changed": 30,
+  "changed": 26,
   "entries": 51,
-  "errors": [],
-  "harvested_at": "2026-12-16T00:30:56Z"
+  "errors": [
+    {
+      "error": "manifest.json not found",
+      "id": "ai-task",
+      "stage": "manifest"
+    },
+    {
+      "error": "manifest.json not found",
+      "id": "anthropic-conversation",
+      "stage": "manifest"
+    },
+    {
+      "error": "manifest.json not found",
+      "id": "elevenlabs",
+      "stage": "manifest"
+    },
+    {
+      "error": "manifest.json not found",
+      "id": "google-cloud-speech",
+      "stage": "manifest"
+    },
+    {
+      "error": "manifest.json not found",
+      "id": "google-generative-ai",
+      "stage": "manifest"
+    },
+    {
+      "error": "manifest.json not found",
+      "id": "openai-conversation",
+      "stage": "manifest"
+    }
+  ],
+  "harvested_at": "2026-12-16T15:29:45Z"
 }
