@@ -1,14 +1,14 @@
 {
   "addon": {
     "apparmor_profile": true,
-    "commit": "4c4ccdc7d18ec6a8b71c47e403c8111afb66ea50",
+    "commit": "c189dcde61c1926b467a0d213e21744538d8658d",
     "config_path": "brain/config.yaml",
     "path": "brain",
     "permissions": [
       {
         "description": "Supervisor API role",
         "evidence": {
-          "commit": "4c4ccdc7d18ec6a8b71c47e403c8111afb66ea50",
+          "commit": "c189dcde61c1926b467a0d213e21744538d8658d",
           "line": 238,
           "path": "brain/config.yaml",
           "repo": "bruhautomation/BRUH-HA-Apps"
@@ -19,7 +19,7 @@
       {
         "description": "Supervisor API access",
         "evidence": {
-          "commit": "4c4ccdc7d18ec6a8b71c47e403c8111afb66ea50",
+          "commit": "c189dcde61c1926b467a0d213e21744538d8658d",
           "line": 237,
           "path": "brain/config.yaml",
           "repo": "bruhautomation/BRUH-HA-Apps"
@@ -30,7 +30,7 @@
       {
         "description": "Home Assistant API access",
         "evidence": {
-          "commit": "4c4ccdc7d18ec6a8b71c47e403c8111afb66ea50",
+          "commit": "c189dcde61c1926b467a0d213e21744538d8658d",
           "line": 239,
           "path": "brain/config.yaml",
           "repo": "bruhautomation/BRUH-HA-Apps"
@@ -41,7 +41,7 @@
       {
         "description": "Home Assistant authentication API",
         "evidence": {
-          "commit": "4c4ccdc7d18ec6a8b71c47e403c8111afb66ea50",
+          "commit": "c189dcde61c1926b467a0d213e21744538d8658d",
           "line": 240,
           "path": "brain/config.yaml",
           "repo": "bruhautomation/BRUH-HA-Apps"
@@ -52,7 +52,7 @@
       {
         "description": "web UI through authenticated ingress",
         "evidence": {
-          "commit": "4c4ccdc7d18ec6a8b71c47e403c8111afb66ea50",
+          "commit": "c189dcde61c1926b467a0d213e21744538d8658d",
           "line": 35,
           "path": "brain/config.yaml",
           "repo": "bruhautomation/BRUH-HA-Apps"
@@ -63,7 +63,7 @@
       {
         "description": "mapped Home Assistant folders",
         "evidence": {
-          "commit": "4c4ccdc7d18ec6a8b71c47e403c8111afb66ea50",
+          "commit": "c189dcde61c1926b467a0d213e21744538d8658d",
           "line": 226,
           "path": "brain/config.yaml",
           "repo": "bruhautomation/BRUH-HA-Apps"
@@ -104,13 +104,13 @@
       ],
       "value": 6
     },
-    "version": "5.5.110"
+    "version": "5.5.128"
   },
   "id": "brain",
   "manifest": {
     "domain": "brain",
     "evidence": {
-      "commit": "4c4ccdc7d18ec6a8b71c47e403c8111afb66ea50",
+      "commit": "c189dcde61c1926b467a0d213e21744538d8658d",
       "line": 21,
       "path": "brain/custom_components/brain/manifest.json",
       "repo": "bruhautomation/BRUH-HA-Apps"
@@ -118,7 +118,7 @@
     "iot_class": "local_polling",
     "name": "brAIn",
     "requirements": [],
-    "version": "5.5.110"
+    "version": "5.5.128"
   },
   "repo": "bruhautomation/BRUH-HA-Apps",
   "repo_meta": {
@@ -127,8 +127,8 @@
     "forks": 1,
     "license": "MIT",
     "open_issues": 0,
-    "pushed_at": "2026-12-14T20:51:03Z",
+    "pushed_at": "2026-12-16T00:10:16Z",
     "stars": 5
   },
-  "sha": "4c4ccdc7d18ec6a8b71c47e403c8111afb66ea50"
+  "sha": "c189dcde61c1926b467a0d213e21744538d8658d"
 }
