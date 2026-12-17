@@ -1,14 +1,32 @@
 {
   "id": "anthropic-conversation",
+  "manifest": {
+    "detected_providers": [
+      "anthropic"
+    ],
+    "domain": "anthropic",
+    "evidence": {
+      "commit": "60da38e292b4fb9eb7a73ba28b6fe99a3d52a5ff",
+      "line": 12,
+      "path": "homeassistant/components/anthropic/manifest.json",
+      "repo": "home-assistant/core"
+    },
+    "iot_class": "cloud_polling",
+    "name": "Anthropic",
+    "requirements": [
+      "anthropic==2.3.0"
+    ],
+    "version": null
+  },
   "repo": "home-assistant/core",
   "repo_meta": {
     "archived": false,
     "default_branch": "dev",
     "forks": 39547,
     "license": "Apache-2.0",
-    "open_issues": 4063,
-    "pushed_at": "2026-12-16T15:13:59Z",
-    "stars": 92915
+    "open_issues": 4100,
+    "pushed_at": "2026-12-17T10:59:06Z",
+    "stars": 92952
   },
-  "sha": "8fc781f2258eb47b33b10ce206dcbb8475c4c38b"
+  "sha": "60da38e292b4fb9eb7a73ba28b6fe99a3d52a5ff"
 }
