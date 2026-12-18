@@ -2,8 +2,8 @@
   "id": "mistral-conversation",
   "in_hacs_default": true,
   "latest_release": {
-    "published_at": "2026-12-12T23:18:49Z",
-    "tag": "v1.3.0"
+    "published_at": "2026-12-17T22:26:25Z",
+    "tag": "v1.4.0"
   },
   "manifest": {
     "detected_providers": [
@@ -11,7 +11,7 @@
     ],
     "domain": "mistral_conversation",
     "evidence": {
-      "commit": "c1ba01c89458575be5c5783bb5696146112ce0d5",
+      "commit": "14605556e962c5dc022532a7b9f2d77981988b8f",
       "line": 11,
       "path": "custom_components/mistral_conversation/manifest.json",
       "repo": "Elijaht-dev/mistralai-conversation"
@@ -21,7 +21,7 @@
     "requirements": [
       "mistralai[realtime]==3.11.0"
     ],
-    "version": "1.3.0"
+    "version": "1.4.0"
   },
   "repo": "Elijaht-dev/mistralai-conversation",
   "repo_meta": {
@@ -30,8 +30,8 @@
     "forks": 0,
     "license": "MIT",
     "open_issues": 3,
-    "pushed_at": "2026-12-12T23:18:49Z",
+    "pushed_at": "2026-12-17T22:26:24Z",
     "stars": 24
   },
-  "sha": "c1ba01c89458575be5c5783bb5696146112ce0d5"
+  "sha": "14605556e962c5dc022532a7b9f2d77981988b8f"
 }
