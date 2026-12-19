@@ -6,7 +6,7 @@
     ],
     "domain": "ollama",
     "evidence": {
-      "commit": "e3b72b40e8a0a03996f50a1135adba9da168cd12",
+      "commit": "9626cde196b681b4ec4a402eb81037d09a9c675d",
       "line": 12,
       "path": "homeassistant/components/ollama/manifest.json",
       "repo": "home-assistant/core"
@@ -22,11 +22,11 @@
   "repo_meta": {
     "archived": false,
     "default_branch": "dev",
-    "forks": 39562,
+    "forks": 39568,
     "license": "Apache-2.0",
-    "open_issues": 4007,
-    "pushed_at": "2026-12-18T10:32:53Z",
-    "stars": 92997
+    "open_issues": 4054,
+    "pushed_at": "2026-12-19T09:22:10Z",
+    "stars": 93005
   },
-  "sha": "e3b72b40e8a0a03996f50a1135adba9da168cd12"
+  "sha": "9626cde196b681b4ec4a402eb81037d09a9c675d"
 }

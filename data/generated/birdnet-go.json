@@ -1,14 +1,14 @@
 {
   "addon": {
     "apparmor_profile": true,
-    "commit": "31803eeaec36757b497d370eb982cc35865ecdfc",
+    "commit": "3ce3ab776d27cb1f6b368bd279189bb044656e57",
     "config_path": "birdnet-go/config.yaml",
     "path": "birdnet-go",
     "permissions": [
       {
         "description": "extra kernel capabilities",
         "evidence": {
-          "commit": "31803eeaec36757b497d370eb982cc35865ecdfc",
+          "commit": "3ce3ab776d27cb1f6b368bd279189bb044656e57",
           "line": 106,
           "path": "birdnet-go/config.yaml",
           "repo": "alexbelgium/hassio-addons"
@@ -23,7 +23,7 @@
       {
         "description": "web UI through authenticated ingress",
         "evidence": {
-          "commit": "31803eeaec36757b497d370eb982cc35865ecdfc",
+          "commit": "3ce3ab776d27cb1f6b368bd279189bb044656e57",
           "line": 80,
           "path": "birdnet-go/config.yaml",
           "repo": "alexbelgium/hassio-addons"
@@ -34,7 +34,7 @@
       {
         "description": "mapped Home Assistant folders",
         "evidence": {
-          "commit": "31803eeaec36757b497d370eb982cc35865ecdfc",
+          "commit": "3ce3ab776d27cb1f6b368bd279189bb044656e57",
           "line": 84,
           "path": "birdnet-go/config.yaml",
           "repo": "alexbelgium/hassio-addons"
@@ -49,7 +49,7 @@
       {
         "description": "direct device access",
         "evidence": {
-          "commit": "31803eeaec36757b497d370eb982cc35865ecdfc",
+          "commit": "3ce3ab776d27cb1f6b368bd279189bb044656e57",
           "line": 9,
           "path": "birdnet-go/config.yaml",
           "repo": "alexbelgium/hassio-addons"
@@ -127,7 +127,7 @@
       {
         "description": "hardware/udev events",
         "evidence": {
-          "commit": "31803eeaec36757b497d370eb982cc35865ecdfc",
+          "commit": "3ce3ab776d27cb1f6b368bd279189bb044656e57",
           "line": 131,
           "path": "birdnet-go/config.yaml",
           "repo": "alexbelgium/hassio-addons"
@@ -138,7 +138,7 @@
       {
         "description": "audio subsystem access",
         "evidence": {
-          "commit": "31803eeaec36757b497d370eb982cc35865ecdfc",
+          "commit": "3ce3ab776d27cb1f6b368bd279189bb044656e57",
           "line": 4,
           "path": "birdnet-go/config.yaml",
           "repo": "alexbelgium/hassio-addons"
@@ -181,9 +181,9 @@
     "default_branch": "main",
     "forks": 225,
     "license": "NOASSERTION",
-    "open_issues": 245,
+    "open_issues": 247,
     "pushed_at": "2026-12-15T01:15:05Z",
-    "stars": 2535
+    "stars": 2538
   },
   "screenshot": {
     "commit": "75819598842ead5263d2c78291cf34a1a610b767",

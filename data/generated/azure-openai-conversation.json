@@ -11,7 +11,7 @@
     ],
     "domain": "azure_openai_conversation",
     "evidence": {
-      "commit": "261e40a24405fc231ffe03b795826c564a89ec74",
+      "commit": "5e8ff5a335427abb44928f3afe02c4c8619151dd",
       "line": 12,
       "path": "custom_components/azure_openai_conversation/manifest.json",
       "repo": "joselcaguilar/azure-openai-ha"
@@ -29,14 +29,14 @@
     "default_branch": "main",
     "forks": 30,
     "license": "MIT",
-    "open_issues": 4,
-    "pushed_at": "2026-12-17T16:32:31Z",
+    "open_issues": 0,
+    "pushed_at": "2026-12-18T11:39:57Z",
     "stars": 78
   },
   "screenshot": {
-    "commit": "261e40a24405fc231ffe03b795826c564a89ec74",
+    "commit": "5e8ff5a335427abb44928f3afe02c4c8619151dd",
     "source": "readme",
     "url": "https://i.imgur.com/v2T6P4w.png"
   },
-  "sha": "261e40a24405fc231ffe03b795826c564a89ec74"
+  "sha": "5e8ff5a335427abb44928f3afe02c4c8619151dd"
 }
