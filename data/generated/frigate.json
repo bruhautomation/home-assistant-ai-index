@@ -129,16 +129,16 @@
   "repo_meta": {
     "archived": false,
     "default_branch": "dev",
-    "forks": 4061,
+    "forks": 4069,
     "license": "MIT",
-    "open_issues": 97,
-    "pushed_at": "2026-12-20T01:48:19Z",
-    "stars": 38769
+    "open_issues": 95,
+    "pushed_at": "2026-12-21T03:32:54Z",
+    "stars": 38814
   },
   "screenshot": {
-    "commit": "4389c9b0d59bddb809148161d1dd983980a83b7f",
+    "commit": "0f1a4849a96143c9a4c52a939f28d6a1ae0010ab",
     "source": "readme",
-    "url": "https://raw.githubusercontent.com/blakeblackshear/frigate/4389c9b0d59bddb809148161d1dd983980a83b7f/docs/static/img/branding/frigate.png"
+    "url": "https://raw.githubusercontent.com/blakeblackshear/frigate/0f1a4849a96143c9a4c52a939f28d6a1ae0010ab/docs/static/img/branding/frigate.png"
   },
-  "sha": "4389c9b0d59bddb809148161d1dd983980a83b7f"
+  "sha": "0f1a4849a96143c9a4c52a939f28d6a1ae0010ab"
 }

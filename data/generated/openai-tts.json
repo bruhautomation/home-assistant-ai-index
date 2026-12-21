@@ -8,7 +8,7 @@
   "manifest": {
     "domain": "openai_tts",
     "evidence": {
-      "commit": "381e3d47cd4267d1aa2941b6ed5378d8e5cdb8cb",
+      "commit": "d26b1b05ee07e3b4a85cde7a45c7f5802dc6f12d",
       "line": 13,
       "path": "custom_components/openai_tts/manifest.json",
       "repo": "sfortis/openai_tts"
@@ -18,7 +18,7 @@
     "requirements": [
       "sentence-stream>=1.3.0"
     ],
-    "version": "3.12"
+    "version": "3.13b1"
   },
   "repo": "sfortis/openai_tts",
   "repo_meta": {
@@ -26,9 +26,9 @@
     "default_branch": "dev",
     "forks": 54,
     "license": "GPL-3.0",
-    "open_issues": 4,
-    "pushed_at": "2026-11-12T18:23:59Z",
+    "open_issues": 5,
+    "pushed_at": "2026-12-20T12:48:38Z",
     "stars": 231
   },
-  "sha": "381e3d47cd4267d1aa2941b6ed5378d8e5cdb8cb"
+  "sha": "d26b1b05ee07e3b4a85cde7a45c7f5802dc6f12d"
 }
