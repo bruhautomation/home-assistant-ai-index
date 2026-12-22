@@ -1,14 +1,14 @@
 {
   "addon": {
     "apparmor_profile": false,
-    "commit": "2e193e8c93292a5263fcab8f35ddbbfbc909feaa",
+    "commit": "5944f00dc0d890f2574f689c2e3d1f96b2ce436d",
     "config_path": "piper/config.yaml",
     "path": "piper",
     "permissions": [
       {
         "description": "web UI through authenticated ingress",
         "evidence": {
-          "commit": "2e193e8c93292a5263fcab8f35ddbbfbc909feaa",
+          "commit": "5944f00dc0d890f2574f689c2e3d1f96b2ce436d",
           "line": 17,
           "path": "piper/config.yaml",
           "repo": "home-assistant/addons"
@@ -19,7 +19,7 @@
       {
         "description": "mapped Home Assistant folders",
         "evidence": {
-          "commit": "2e193e8c93292a5263fcab8f35ddbbfbc909feaa",
+          "commit": "5944f00dc0d890f2574f689c2e3d1f96b2ce436d",
           "line": 15,
           "path": "piper/config.yaml",
           "repo": "home-assistant/addons"
@@ -52,10 +52,10 @@
   "repo_meta": {
     "archived": false,
     "default_branch": "main",
-    "forks": 70,
+    "forks": 71,
     "license": "MIT",
-    "open_issues": 8,
-    "pushed_at": "2026-12-20T20:06:43Z",
+    "open_issues": 9,
+    "pushed_at": "2026-12-21T18:52:42Z",
     "stars": 238
   },
   "sha": "97a546e9142dceb44c3266a1398ec56b02873755"

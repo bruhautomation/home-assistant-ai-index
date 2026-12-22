@@ -8,16 +8,16 @@
   "repo_meta": {
     "archived": false,
     "default_branch": "main",
-    "forks": 979,
+    "forks": 980,
     "license": "NOASSERTION",
-    "open_issues": 223,
-    "pushed_at": "2026-12-04T16:50:19Z",
-    "stars": 9096
+    "open_issues": 222,
+    "pushed_at": "2026-12-21T21:25:07Z",
+    "stars": 9103
   },
   "screenshot": {
-    "commit": "04fad5d3efc518c4c2ad8cd14904f1d966ac3605",
+    "commit": "8ce759f0a46720eef8f2eb4df372d2af752ee3bc",
     "source": "readme",
-    "url": "https://raw.githubusercontent.com/jomjol/AI-on-the-edge-device/04fad5d3efc518c4c2ad8cd14904f1d966ac3605/images/web-installer.png"
+    "url": "https://raw.githubusercontent.com/jomjol/AI-on-the-edge-device/8ce759f0a46720eef8f2eb4df372d2af752ee3bc/images/web-installer.png"
   },
-  "sha": "04fad5d3efc518c4c2ad8cd14904f1d966ac3605"
+  "sha": "8ce759f0a46720eef8f2eb4df372d2af752ee3bc"
 }
