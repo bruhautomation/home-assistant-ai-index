@@ -6,7 +6,7 @@
     ],
     "domain": "anthropic",
     "evidence": {
-      "commit": "baf3d84acfeaf09d37bfd7fe1a646589c7e203d3",
+      "commit": "2756f839e8bf2b91c621b764073571056e3ddbbc",
       "line": 12,
       "path": "homeassistant/components/anthropic/manifest.json",
       "repo": "home-assistant/core"
@@ -22,11 +22,11 @@
   "repo_meta": {
     "archived": false,
     "default_branch": "dev",
-    "forks": 39591,
+    "forks": 39567,
     "license": "Apache-2.0",
-    "open_issues": 4140,
-    "pushed_at": "2026-12-23T11:33:59Z",
-    "stars": 93133
+    "open_issues": 4154,
+    "pushed_at": "2026-12-24T11:29:21Z",
+    "stars": 93185
   },
-  "sha": "baf3d84acfeaf09d37bfd7fe1a646589c7e203d3"
+  "sha": "2756f839e8bf2b91c621b764073571056e3ddbbc"
 }

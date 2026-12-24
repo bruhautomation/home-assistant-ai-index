@@ -1,23 +1,23 @@
 {
   "id": "localai",
   "latest_release": {
-    "published_at": "2026-12-18T23:37:30Z",
-    "tag": "v5.3.0"
+    "published_at": "2026-12-23T17:11:33Z",
+    "tag": "v5.3.1"
   },
   "repo": "mudler/LocalAI",
   "repo_meta": {
     "archived": false,
     "default_branch": "master",
-    "forks": 4733,
+    "forks": 4735,
     "license": "MIT",
-    "open_issues": 187,
-    "pushed_at": "2026-12-23T11:20:44Z",
-    "stars": 51094
+    "open_issues": 212,
+    "pushed_at": "2026-12-24T10:46:38Z",
+    "stars": 51117
   },
   "screenshot": {
-    "commit": "fa2383f929bf361797c7ce0aa6681e62cda891e5",
+    "commit": "9c619d099ca7e665ea942c1aae99c8e721e3354f",
     "source": "readme",
-    "url": "https://raw.githubusercontent.com/mudler/LocalAI/fa2383f929bf361797c7ce0aa6681e62cda891e5/docs/static/images/diagrams/composable-core.png"
+    "url": "https://raw.githubusercontent.com/mudler/LocalAI/9c619d099ca7e665ea942c1aae99c8e721e3354f/docs/static/images/diagrams/composable-core.png"
   },
-  "sha": "fa2383f929bf361797c7ce0aa6681e62cda891e5"
+  "sha": "9c619d099ca7e665ea942c1aae99c8e721e3354f"
 }
