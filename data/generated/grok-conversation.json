@@ -11,7 +11,7 @@
     ],
     "domain": "grok_conversation",
     "evidence": {
-      "commit": "5e2d9eab424f9ded14710ad1464ef9ec946aad20",
+      "commit": "f4d48a8169ed8aa6f35f208a32b6ea8d71c42ee0",
       "line": 25,
       "path": "custom_components/grok_conversation/manifest.json",
       "repo": "braytonstafford/grok_conversation"
@@ -31,8 +31,8 @@
     "forks": 11,
     "license": "MIT",
     "open_issues": 0,
-    "pushed_at": "2026-11-06T22:21:06Z",
+    "pushed_at": "2026-12-24T14:18:30Z",
     "stars": 47
   },
-  "sha": "5e2d9eab424f9ded14710ad1464ef9ec946aad20"
+  "sha": "f4d48a8169ed8aa6f35f208a32b6ea8d71c42ee0"
 }
