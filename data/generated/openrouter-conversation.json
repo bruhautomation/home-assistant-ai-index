@@ -6,7 +6,7 @@
     ],
     "domain": "open_router",
     "evidence": {
-      "commit": "58305f1f2673e2d34afeff8bb5ab9909e330d40a",
+      "commit": "645fd911675c42207394b90971677c23d46378ea",
       "line": 12,
       "path": "homeassistant/components/open_router/manifest.json",
       "repo": "home-assistant/core"
@@ -23,11 +23,11 @@
   "repo_meta": {
     "archived": false,
     "default_branch": "dev",
-    "forks": 39579,
+    "forks": 39585,
     "license": "Apache-2.0",
-    "open_issues": 4141,
-    "pushed_at": "2026-12-25T11:22:58Z",
-    "stars": 93238
+    "open_issues": 4179,
+    "pushed_at": "2026-12-26T10:56:27Z",
+    "stars": 93277
   },
-  "sha": "58305f1f2673e2d34afeff8bb5ab9909e330d40a"
+  "sha": "645fd911675c42207394b90971677c23d46378ea"
 }
