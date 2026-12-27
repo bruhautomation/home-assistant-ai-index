@@ -1,29 +1,8 @@
 {
   "id": "ai-automation-suggester",
-  "in_hacs_default": true,
   "latest_release": {
     "published_at": "2026-12-06T13:12:41Z",
     "tag": "v1.8.0"
-  },
-  "manifest": {
-    "detected_providers": [
-      "anthropic"
-    ],
-    "domain": "ai_automation_suggester",
-    "evidence": {
-      "commit": "2545283c7d801d7b390cf0135b5842196bd4824c",
-      "line": 9,
-      "path": "custom_components/ai_automation_suggester/manifest.json",
-      "repo": "ITSpecialist111/ai_automation_suggester"
-    },
-    "iot_class": "cloud_polling",
-    "name": "AI Automation Suggester",
-    "requirements": [
-      "anthropic>=0.8.0",
-      "litellm>=1.67.0",
-      "voluptuous>=0.13.1"
-    ],
-    "version": "1.8.0"
   },
   "repo": "ITSpecialist111/ai_automation_suggester",
   "repo_meta": {

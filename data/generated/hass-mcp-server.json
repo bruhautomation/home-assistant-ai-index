@@ -1,6 +1,5 @@
 {
   "id": "hass-mcp-server",
-  "in_hacs_default": true,
   "latest_release": {
     "published_at": "2026-11-11T15:07:59Z",
     "tag": "v2.2.0"

@@ -1,6 +1,5 @@
 {
   "id": "mcp-assist",
-  "in_hacs_default": true,
   "latest_release": {
     "published_at": "2026-10-29T22:53:50Z",
     "tag": "v0.19.1"
@@ -25,11 +24,11 @@
   "repo_meta": {
     "archived": false,
     "default_branch": "main",
-    "forks": 26,
+    "forks": 25,
     "license": "MIT",
     "open_issues": 16,
     "pushed_at": "2026-11-04T17:05:32Z",
-    "stars": 119
+    "stars": 120
   },
   "sha": "bf45b11c2f15cff2f634dda70b257f4ede2eb56a"
 }

@@ -1,6 +1,5 @@
 {
   "id": "stream-assist",
-  "in_hacs_default": false,
   "latest_release": {
     "published_at": "2024-06-12T12:08:56Z",
     "tag": "v2.1.0"

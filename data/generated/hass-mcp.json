@@ -1,18 +1,18 @@
 {
   "id": "hass-mcp",
   "latest_release": {
-    "published_at": "2026-12-24T15:35:17Z",
-    "tag": "v0.8.2"
+    "published_at": "2026-12-27T00:09:32Z",
+    "tag": "v0.9.0"
   },
   "repo": "voska/hass-mcp",
   "repo_meta": {
     "archived": false,
     "default_branch": "master",
-    "forks": 58,
+    "forks": 59,
     "license": "MIT",
     "open_issues": 4,
-    "pushed_at": "2026-12-26T05:37:09Z",
+    "pushed_at": "2026-12-27T00:05:48Z",
     "stars": 352
   },
-  "sha": "794caa675b4851c76473011ef3037659542b1f71"
+  "sha": "bc4148bc847129ab7a234cd95c6f0b31825b8b00"
 }

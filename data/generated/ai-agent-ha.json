@@ -1,22 +1,8 @@
 {
   "id": "ai-agent-ha",
-  "in_hacs_default": true,
   "latest_release": {
     "published_at": "2026-07-14T18:42:47Z",
     "tag": "v1.42"
-  },
-  "manifest": {
-    "domain": "ai_agent_ha",
-    "evidence": {
-      "commit": "46cf8b90327e05a5882eb9ffb0066a35c4661530",
-      "line": 18,
-      "path": "custom_components/ai_agent_ha/manifest.json",
-      "repo": "sbenodiz/ai_agent_ha"
-    },
-    "iot_class": "cloud_polling",
-    "name": "AI Agent HA",
-    "requirements": [],
-    "version": "1.14.1"
   },
   "repo": "sbenodiz/ai_agent_ha",
   "repo_meta": {

@@ -1,6 +1,5 @@
 {
   "id": "ollama-vision",
-  "in_hacs_default": true,
   "latest_release": {
     "published_at": "2026-11-01T10:59:42Z",
     "tag": "1.0.11"

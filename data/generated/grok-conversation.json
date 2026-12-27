@@ -1,9 +1,8 @@
 {
   "id": "grok-conversation",
-  "in_hacs_default": true,
   "latest_release": {
-    "published_at": "2026-11-06T22:21:13Z",
-    "tag": "v1.11.2"
+    "published_at": "2026-12-26T22:12:45Z",
+    "tag": "v1.12.1"
   },
   "manifest": {
     "detected_providers": [
@@ -11,8 +10,8 @@
     ],
     "domain": "grok_conversation",
     "evidence": {
-      "commit": "f4d48a8169ed8aa6f35f208a32b6ea8d71c42ee0",
-      "line": 25,
+      "commit": "88a107cd854e85cf187ea0011df0ce312f10eadc",
+      "line": 33,
       "path": "custom_components/grok_conversation/manifest.json",
       "repo": "braytonstafford/grok_conversation"
     },
@@ -22,7 +21,7 @@
       "openai>=2.21.0,<4",
       "voluptuous-openapi"
     ],
-    "version": "1.11.2"
+    "version": "1.12.1"
   },
   "repo": "braytonstafford/grok_conversation",
   "repo_meta": {
@@ -30,9 +29,9 @@
     "default_branch": "master",
     "forks": 11,
     "license": "MIT",
-    "open_issues": 0,
-    "pushed_at": "2026-12-24T14:18:30Z",
+    "open_issues": 1,
+    "pushed_at": "2026-12-26T22:12:45Z",
     "stars": 47
   },
-  "sha": "f4d48a8169ed8aa6f35f208a32b6ea8d71c42ee0"
+  "sha": "88a107cd854e85cf187ea0011df0ce312f10eadc"
 }

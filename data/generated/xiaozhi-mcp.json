@@ -1,24 +1,8 @@
 {
   "id": "xiaozhi-mcp",
-  "in_hacs_default": true,
   "latest_release": {
     "published_at": "2026-11-09T21:08:22Z",
     "tag": "v0.0.29"
-  },
-  "manifest": {
-    "domain": "xiaozhi_mcp",
-    "evidence": {
-      "commit": "4ec9f14f80052fa216889bcfb53abdb8f4524438",
-      "line": 13,
-      "path": "custom_components/xiaozhi_mcp/manifest.json",
-      "repo": "mac8005/xiaozhi-mcp-ha"
-    },
-    "iot_class": "cloud_push",
-    "name": "Xiaozhi MCP",
-    "requirements": [
-      "websockets==15.0.1"
-    ],
-    "version": "0.0.29"
   },
   "repo": "mac8005/xiaozhi-mcp-ha",
   "repo_meta": {

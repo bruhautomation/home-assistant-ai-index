@@ -1,7 +1,98 @@
 {
   "api_authenticated": true,
-  "changed": 26,
+  "changed": 45,
   "entries": 51,
-  "errors": [],
-  "harvested_at": "2026-12-26T11:04:59Z"
+  "errors": [
+    {
+      "error": "could not fetch HACS default list",
+      "id": "-",
+      "stage": "hacs_default"
+    },
+    {
+      "error": "manifest.json not found",
+      "id": "ai-agent-ha",
+      "stage": "manifest"
+    },
+    {
+      "error": "manifest.json not found",
+      "id": "ai-automation-suggester",
+      "stage": "manifest"
+    },
+    {
+      "error": "manifest.json not found",
+      "id": "amazon-rekognition",
+      "stage": "manifest"
+    },
+    {
+      "error": "manifest.json not found",
+      "id": "brain",
+      "stage": "manifest"
+    },
+    {
+      "error": "no config at bruhautomation/BRUH-HA-Apps/brain",
+      "id": "brain",
+      "stage": "addon"
+    },
+    {
+      "error": "manifest.json not found",
+      "id": "fallback-conversation",
+      "stage": "manifest"
+    },
+    {
+      "error": "manifest.json not found",
+      "id": "google-cloud-speech",
+      "stage": "manifest"
+    },
+    {
+      "error": "manifest.json not found",
+      "id": "google-generative-ai",
+      "stage": "manifest"
+    },
+    {
+      "error": "manifest.json not found",
+      "id": "ha-mcp-for-xiaozhi",
+      "stage": "manifest"
+    },
+    {
+      "error": "manifest.json not found",
+      "id": "ha-text-ai",
+      "stage": "manifest"
+    },
+    {
+      "error": "manifest.json not found",
+      "id": "home-generative-agent",
+      "stage": "manifest"
+    },
+    {
+      "error": "manifest.json not found",
+      "id": "openai-conversation",
+      "stage": "manifest"
+    },
+    {
+      "error": "manifest.json not found",
+      "id": "openai-tts",
+      "stage": "manifest"
+    },
+    {
+      "error": "manifest.json not found",
+      "id": "openrouter-conversation",
+      "stage": "manifest"
+    },
+    {
+      "error": "no config at home-assistant/addons/piper",
+      "id": "piper-addon",
+      "stage": "addon"
+    },
+    {
+      "error": "manifest.json not found",
+      "id": "voice-satellite",
+      "stage": "manifest"
+    },
+    {
+      "error": "manifest.json not found",
+      "id": "xiaozhi-mcp",
+      "stage": "manifest"
+    }
+  ],
+  "harvested_at": "2026-12-27T11:16:14Z"
 }

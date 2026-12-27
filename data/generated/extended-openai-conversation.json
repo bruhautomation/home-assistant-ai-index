@@ -1,6 +1,5 @@
 {
   "id": "extended-openai-conversation",
-  "in_hacs_default": true,
   "latest_release": {
     "published_at": "2026-10-11T15:40:53Z",
     "tag": "2.0.3"

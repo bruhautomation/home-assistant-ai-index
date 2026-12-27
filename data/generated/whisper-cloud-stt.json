@@ -1,6 +1,5 @@
 {
   "id": "whisper-cloud-stt",
-  "in_hacs_default": true,
   "latest_release": {
     "published_at": "2026-12-16T06:17:06Z",
     "tag": "3.2.0"
