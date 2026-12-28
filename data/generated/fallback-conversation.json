@@ -1,8 +1,22 @@
 {
   "id": "fallback-conversation",
+  "in_hacs_default": false,
   "latest_release": {
     "published_at": "2024-09-28T16:07:29Z",
     "tag": "v2.0.2"
+  },
+  "manifest": {
+    "domain": "fallback_conversation",
+    "evidence": {
+      "commit": "1e8e616916d5e19f315554c843036948b686c2ac",
+      "line": 15,
+      "path": "custom_components/fallback_conversation/manifest.json",
+      "repo": "m50/ha-fallback-conversation"
+    },
+    "iot_class": "local_polling",
+    "name": "Fallback Conversation Agent",
+    "requirements": [],
+    "version": "2.0.2"
   },
   "repo": "m50/ha-fallback-conversation",
   "repo_meta": {

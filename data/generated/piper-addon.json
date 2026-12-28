@@ -1,4 +1,48 @@
 {
+  "addon": {
+    "apparmor_profile": false,
+    "commit": "5944f00dc0d890f2574f689c2e3d1f96b2ce436d",
+    "config_path": "piper/config.yaml",
+    "path": "piper",
+    "permissions": [
+      {
+        "description": "web UI through authenticated ingress",
+        "evidence": {
+          "commit": "5944f00dc0d890f2574f689c2e3d1f96b2ce436d",
+          "line": 17,
+          "path": "piper/config.yaml",
+          "repo": "home-assistant/addons"
+        },
+        "key": "ingress",
+        "value": true
+      },
+      {
+        "description": "mapped Home Assistant folders",
+        "evidence": {
+          "commit": "5944f00dc0d890f2574f689c2e3d1f96b2ce436d",
+          "line": 15,
+          "path": "piper/config.yaml",
+          "repo": "home-assistant/addons"
+        },
+        "key": "map",
+        "value": [
+          "share"
+        ]
+      }
+    ],
+    "repo": "home-assistant/addons",
+    "supervisor_rating": {
+      "breakdown": [
+        {
+          "key": "ingress",
+          "modifier": 2,
+          "reason": "UI served through authenticated ingress"
+        }
+      ],
+      "value": 7
+    },
+    "version": "2.5.7"
+  },
   "id": "piper-addon",
   "latest_release": {
     "published_at": "2026-12-15T21:22:33Z",
@@ -12,7 +56,7 @@
     "license": "MIT",
     "open_issues": 10,
     "pushed_at": "2026-12-25T21:12:37Z",
-    "stars": 238
+    "stars": 239
   },
   "sha": "9c22c6af49acf20f5d87d82da505905cc6e8b54e"
 }

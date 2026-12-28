@@ -1,8 +1,28 @@
 {
   "id": "ha-text-ai",
+  "in_hacs_default": true,
   "latest_release": {
     "published_at": "2026-10-13T19:05:42Z",
     "tag": "v2.5.3"
+  },
+  "manifest": {
+    "detected_providers": [
+      "google"
+    ],
+    "domain": "ha_text_ai",
+    "evidence": {
+      "commit": "6bfaf253eed7471a27d895b7a8257eaf2af96d80",
+      "line": 10,
+      "path": "custom_components/ha_text_ai/manifest.json",
+      "repo": "smkrv/ha-text-ai"
+    },
+    "iot_class": "cloud_polling",
+    "name": "HA Text AI",
+    "requirements": [
+      "aiofiles>=23.0.0,<26.0.0",
+      "google-genai>=1.16.0,<3.0.0"
+    ],
+    "version": "2.5.3"
   },
   "repo": "smkrv/ha-text-ai",
   "repo_meta": {

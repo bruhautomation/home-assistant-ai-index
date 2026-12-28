@@ -1,5 +1,6 @@
 {
   "id": "grok-conversation",
+  "in_hacs_default": true,
   "latest_release": {
     "published_at": "2026-12-26T22:12:45Z",
     "tag": "v1.12.1"

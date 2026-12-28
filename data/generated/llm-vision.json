@@ -1,5 +1,6 @@
 {
   "id": "llm-vision",
+  "in_hacs_default": true,
   "latest_release": {
     "published_at": "2026-09-03T12:13:31Z",
     "tag": "v1.7.2"
@@ -29,7 +30,7 @@
     "license": "Apache-2.0",
     "open_issues": 43,
     "pushed_at": "2026-11-12T12:54:00Z",
-    "stars": 1557
+    "stars": 1558
   },
   "sha": "b81d62688f549332194413ae500eed81b313a58e"
 }

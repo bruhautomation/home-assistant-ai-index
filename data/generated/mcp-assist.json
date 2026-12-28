@@ -1,5 +1,6 @@
 {
   "id": "mcp-assist",
+  "in_hacs_default": true,
   "latest_release": {
     "published_at": "2026-10-29T22:53:50Z",
     "tag": "v0.19.1"

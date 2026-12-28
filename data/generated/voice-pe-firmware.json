@@ -1,8 +1,8 @@
 {
   "id": "voice-pe-firmware",
   "latest_release": {
-    "published_at": "2026-09-17T06:31:49Z",
-    "tag": "26.9.0"
+    "published_at": "2026-12-18T13:51:17Z",
+    "tag": "26.12.0"
   },
   "repo": "esphome/home-assistant-voice-pe",
   "repo_meta": {
@@ -10,9 +10,9 @@
     "default_branch": "dev",
     "forks": 323,
     "license": "NOASSERTION",
-    "open_issues": 134,
-    "pushed_at": "2026-12-25T20:48:33Z",
+    "open_issues": 132,
+    "pushed_at": "2026-12-28T11:03:46Z",
     "stars": 799
   },
-  "sha": "08c9fb026dde067b2d181a3dc90325c0afdf0363"
+  "sha": "2b2a8c4c96c67dd0cb112df42fa4dbf00cdbb6b8"
 }

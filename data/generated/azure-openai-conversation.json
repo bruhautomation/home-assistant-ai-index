@@ -1,5 +1,6 @@
 {
   "id": "azure-openai-conversation",
+  "in_hacs_default": true,
   "latest_release": {
     "published_at": "2026-12-03T20:06:05Z",
     "tag": "v5.2.0"

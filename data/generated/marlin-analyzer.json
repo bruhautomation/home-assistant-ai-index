@@ -1,5 +1,6 @@
 {
   "id": "marlin-analyzer",
+  "in_hacs_default": false,
   "latest_release": {
     "published_at": "2026-06-08T13:29:39Z",
     "tag": "0.1.0"

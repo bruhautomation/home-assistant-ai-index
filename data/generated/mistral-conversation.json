@@ -1,5 +1,6 @@
 {
   "id": "mistral-conversation",
+  "in_hacs_default": true,
   "latest_release": {
     "published_at": "2026-12-26T11:25:33Z",
     "tag": "v1.6.0"
@@ -28,7 +29,7 @@
     "default_branch": "main",
     "forks": 0,
     "license": "MIT",
-    "open_issues": 3,
+    "open_issues": 4,
     "pushed_at": "2026-12-26T11:51:07Z",
     "stars": 26
   },
