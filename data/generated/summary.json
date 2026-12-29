@@ -1,7 +1,13 @@
 {
   "api_authenticated": true,
-  "changed": 46,
+  "changed": 35,
   "entries": 51,
-  "errors": [],
-  "harvested_at": "2026-12-28T13:21:43Z"
+  "errors": [
+    {
+      "error": "manifest.json not found",
+      "id": "anthropic-conversation",
+      "stage": "manifest"
+    }
+  ],
+  "harvested_at": "2026-12-29T12:46:48Z"
 }

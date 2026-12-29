@@ -13,7 +13,7 @@
     ],
     "domain": "llama_conversation",
     "evidence": {
-      "commit": "83531a95fc4beecec9c38c996a9b033426691802",
+      "commit": "b0e56a8b6f46ae6226678ccf142ed5a6c244cdcb",
       "line": 11,
       "path": "custom_components/llama_conversation/manifest.json",
       "repo": "acon96/home-llm"
@@ -36,8 +36,8 @@
     "forks": 164,
     "license": null,
     "open_issues": 39,
-    "pushed_at": "2026-11-27T20:48:43Z",
-    "stars": 1522
+    "pushed_at": "2026-12-29T03:25:22Z",
+    "stars": 1524
   },
-  "sha": "83531a95fc4beecec9c38c996a9b033426691802"
+  "sha": "b0e56a8b6f46ae6226678ccf142ed5a6c244cdcb"
 }

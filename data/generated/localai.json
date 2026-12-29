@@ -8,16 +8,16 @@
   "repo_meta": {
     "archived": false,
     "default_branch": "master",
-    "forks": 4753,
+    "forks": 4759,
     "license": "MIT",
-    "open_issues": 336,
-    "pushed_at": "2026-12-28T13:15:12Z",
-    "stars": 51195
+    "open_issues": 259,
+    "pushed_at": "2026-12-29T12:30:34Z",
+    "stars": 51218
   },
   "screenshot": {
-    "commit": "207c06fa39f59b9c4cdd174517d47deefd219aee",
+    "commit": "a95f93402cea4da85201d105f5feb21df7379878",
     "source": "readme",
-    "url": "https://raw.githubusercontent.com/mudler/LocalAI/207c06fa39f59b9c4cdd174517d47deefd219aee/docs/static/images/diagrams/composable-core.png"
+    "url": "https://raw.githubusercontent.com/mudler/LocalAI/a95f93402cea4da85201d105f5feb21df7379878/docs/static/images/diagrams/composable-core.png"
   },
-  "sha": "207c06fa39f59b9c4cdd174517d47deefd219aee"
+  "sha": "a95f93402cea4da85201d105f5feb21df7379878"
 }
