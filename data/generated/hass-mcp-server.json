@@ -2,13 +2,13 @@
   "id": "hass-mcp-server",
   "in_hacs_default": true,
   "latest_release": {
-    "published_at": "2026-11-11T15:07:59Z",
-    "tag": "v2.2.0"
+    "published_at": "2026-12-29T16:28:38Z",
+    "tag": "v2.2.1"
   },
   "manifest": {
     "domain": "mcp_server_http_transport",
     "evidence": {
-      "commit": "e844bb551601ac41cb4d5f50112851d55cc14454",
+      "commit": "274773190c6e2154196ae388b0263afa26c677ca",
       "line": 10,
       "path": "custom_components/mcp_server_http_transport/manifest.json",
       "repo": "ganhammar/hass-mcp-server"
@@ -18,7 +18,7 @@
     "requirements": [
       "python-dateutil>=2.9.0"
     ],
-    "version": "2.2.0"
+    "version": "2.2.1"
   },
   "repo": "ganhammar/hass-mcp-server",
   "repo_meta": {
@@ -26,14 +26,14 @@
     "default_branch": "main",
     "forks": 26,
     "license": "MIT",
-    "open_issues": 6,
-    "pushed_at": "2026-11-11T15:07:58Z",
+    "open_issues": 5,
+    "pushed_at": "2026-12-29T16:28:38Z",
     "stars": 86
   },
   "screenshot": {
-    "commit": "e844bb551601ac41cb4d5f50112851d55cc14454",
+    "commit": "274773190c6e2154196ae388b0263afa26c677ca",
     "source": "readme",
     "url": "https://raw.githubusercontent.com/ganhammar/hass-mcp-server/main/docs/images/demo.gif"
   },
-  "sha": "e844bb551601ac41cb4d5f50112851d55cc14454"
+  "sha": "274773190c6e2154196ae388b0263afa26c677ca"
 }

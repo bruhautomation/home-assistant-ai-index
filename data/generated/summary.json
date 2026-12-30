@@ -1,13 +1,18 @@
 {
   "api_authenticated": true,
-  "changed": 35,
+  "changed": 32,
   "entries": 51,
   "errors": [
     {
       "error": "manifest.json not found",
-      "id": "anthropic-conversation",
+      "id": "ai-task",
+      "stage": "manifest"
+    },
+    {
+      "error": "manifest.json not found",
+      "id": "google-generative-ai",
       "stage": "manifest"
     }
   ],
-  "harvested_at": "2026-12-29T12:46:48Z"
+  "harvested_at": "2026-12-30T11:59:42Z"
 }
