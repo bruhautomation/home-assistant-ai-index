@@ -6,7 +6,7 @@
     ],
     "domain": "openai_conversation",
     "evidence": {
-      "commit": "af9526a7109ad56fc48dfb2ee679f8aba298e133",
+      "commit": "5e9c8676ddaedb84bd9ec91e056bf7fcfcec829c",
       "line": 12,
       "path": "homeassistant/components/openai_conversation/manifest.json",
       "repo": "home-assistant/core"
@@ -14,7 +14,7 @@
     "iot_class": "cloud_polling",
     "name": "OpenAI",
     "requirements": [
-      "openai[realtime]==3.60.0",
+      "openai[realtime]==3.76.1",
       "sentence-stream==1.3.0"
     ],
     "version": null
@@ -23,11 +23,11 @@
   "repo_meta": {
     "archived": false,
     "default_branch": "dev",
-    "forks": 39607,
+    "forks": 39612,
     "license": "Apache-2.0",
-    "open_issues": 4094,
-    "pushed_at": "2026-12-30T11:59:07Z",
-    "stars": 93446
+    "open_issues": 3929,
+    "pushed_at": "2026-12-31T12:27:34Z",
+    "stars": 93482
   },
-  "sha": "af9526a7109ad56fc48dfb2ee679f8aba298e133"
+  "sha": "5e9c8676ddaedb84bd9ec91e056bf7fcfcec829c"
 }

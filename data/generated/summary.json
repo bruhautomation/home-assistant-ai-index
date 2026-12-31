@@ -1,18 +1,7 @@
 {
   "api_authenticated": true,
-  "changed": 32,
+  "changed": 36,
   "entries": 51,
-  "errors": [
-    {
-      "error": "manifest.json not found",
-      "id": "ai-task",
-      "stage": "manifest"
-    },
-    {
-      "error": "manifest.json not found",
-      "id": "google-generative-ai",
-      "stage": "manifest"
-    }
-  ],
-  "harvested_at": "2026-12-30T11:59:42Z"
+  "errors": [],
+  "harvested_at": "2026-12-31T12:28:55Z"
 }
