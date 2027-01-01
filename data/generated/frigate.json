@@ -1,14 +1,14 @@
 {
   "addon": {
     "apparmor_profile": false,
-    "commit": "0802d525253eebbb20789b5966ab3b9cac60bf5c",
+    "commit": "4561765d448eebe25cbce31ea58e2ba68e7cf4e9",
     "config_path": "frigate/config.yaml",
     "path": "frigate",
     "permissions": [
       {
         "description": "extra kernel capabilities",
         "evidence": {
-          "commit": "0802d525253eebbb20789b5966ab3b9cac60bf5c",
+          "commit": "4561765d448eebe25cbce31ea58e2ba68e7cf4e9",
           "line": 58,
           "path": "frigate/config.yaml",
           "repo": "blakeblackshear/frigate-hass-addons"
@@ -21,7 +21,7 @@
       {
         "description": "Supervisor API access",
         "evidence": {
-          "commit": "0802d525253eebbb20789b5966ab3b9cac60bf5c",
+          "commit": "4561765d448eebe25cbce31ea58e2ba68e7cf4e9",
           "line": 25,
           "path": "frigate/config.yaml",
           "repo": "blakeblackshear/frigate-hass-addons"
@@ -32,7 +32,7 @@
       {
         "description": "Home Assistant API access",
         "evidence": {
-          "commit": "0802d525253eebbb20789b5966ab3b9cac60bf5c",
+          "commit": "4561765d448eebe25cbce31ea58e2ba68e7cf4e9",
           "line": 24,
           "path": "frigate/config.yaml",
           "repo": "blakeblackshear/frigate-hass-addons"
@@ -43,7 +43,7 @@
       {
         "description": "web UI through authenticated ingress",
         "evidence": {
-          "commit": "0802d525253eebbb20789b5966ab3b9cac60bf5c",
+          "commit": "4561765d448eebe25cbce31ea58e2ba68e7cf4e9",
           "line": 20,
           "path": "frigate/config.yaml",
           "repo": "blakeblackshear/frigate-hass-addons"
@@ -54,7 +54,7 @@
       {
         "description": "mapped Home Assistant folders",
         "evidence": {
-          "commit": "0802d525253eebbb20789b5966ab3b9cac60bf5c",
+          "commit": "4561765d448eebe25cbce31ea58e2ba68e7cf4e9",
           "line": 68,
           "path": "frigate/config.yaml",
           "repo": "blakeblackshear/frigate-hass-addons"
@@ -70,7 +70,7 @@
       {
         "description": "direct device access",
         "evidence": {
-          "commit": "0802d525253eebbb20789b5966ab3b9cac60bf5c",
+          "commit": "4561765d448eebe25cbce31ea58e2ba68e7cf4e9",
           "line": 42,
           "path": "frigate/config.yaml",
           "repo": "blakeblackshear/frigate-hass-addons"
@@ -93,7 +93,7 @@
       {
         "description": "video device access",
         "evidence": {
-          "commit": "0802d525253eebbb20789b5966ab3b9cac60bf5c",
+          "commit": "4561765d448eebe25cbce31ea58e2ba68e7cf4e9",
           "line": 55,
           "path": "frigate/config.yaml",
           "repo": "blakeblackshear/frigate-hass-addons"
@@ -129,16 +129,16 @@
   "repo_meta": {
     "archived": false,
     "default_branch": "dev",
-    "forks": 4111,
+    "forks": 4115,
     "license": "MIT",
-    "open_issues": 95,
-    "pushed_at": "2026-12-31T03:45:18Z",
-    "stars": 39129
+    "open_issues": 96,
+    "pushed_at": "2027-01-01T12:27:11Z",
+    "stars": 39155
   },
   "screenshot": {
-    "commit": "904f588536570794edec5b71886ca41f404f754e",
+    "commit": "702eb8148329039e7e711c0f1478730eaaeafc6c",
     "source": "readme",
-    "url": "https://raw.githubusercontent.com/blakeblackshear/frigate/904f588536570794edec5b71886ca41f404f754e/docs/static/img/branding/frigate.png"
+    "url": "https://raw.githubusercontent.com/blakeblackshear/frigate/702eb8148329039e7e711c0f1478730eaaeafc6c/docs/static/img/branding/frigate.png"
   },
-  "sha": "904f588536570794edec5b71886ca41f404f754e"
+  "sha": "702eb8148329039e7e711c0f1478730eaaeafc6c"
 }
