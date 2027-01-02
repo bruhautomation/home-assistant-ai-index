@@ -2,8 +2,8 @@
   "id": "ai-automation-suggester",
   "in_hacs_default": true,
   "latest_release": {
-    "published_at": "2026-12-06T13:12:41Z",
-    "tag": "v1.8.0"
+    "published_at": "2027-01-02T09:50:46Z",
+    "tag": "v1.9.0"
   },
   "manifest": {
     "detected_providers": [
@@ -11,7 +11,7 @@
     ],
     "domain": "ai_automation_suggester",
     "evidence": {
-      "commit": "2545283c7d801d7b390cf0135b5842196bd4824c",
+      "commit": "4b7f1202d708743d912e2a0e10930a5e5c6f9f8f",
       "line": 9,
       "path": "custom_components/ai_automation_suggester/manifest.json",
       "repo": "ITSpecialist111/ai_automation_suggester"
@@ -23,22 +23,22 @@
       "litellm>=1.67.0",
       "voluptuous>=0.13.1"
     ],
-    "version": "1.8.0"
+    "version": "1.9.0"
   },
   "repo": "ITSpecialist111/ai_automation_suggester",
   "repo_meta": {
     "archived": false,
     "default_branch": "main",
-    "forks": 56,
+    "forks": 57,
     "license": "MIT",
-    "open_issues": 11,
-    "pushed_at": "2026-12-06T13:12:40Z",
-    "stars": 822
+    "open_issues": 4,
+    "pushed_at": "2027-01-02T09:50:46Z",
+    "stars": 823
   },
   "screenshot": {
-    "commit": "2545283c7d801d7b390cf0135b5842196bd4824c",
+    "commit": "4b7f1202d708743d912e2a0e10930a5e5c6f9f8f",
     "source": "readme",
     "url": "https://raw.githubusercontent.com/ITSpecialist111/ai_automation_suggester/main/Screenshot%202025-01-19%20082247-1.png"
   },
-  "sha": "2545283c7d801d7b390cf0135b5842196bd4824c"
+  "sha": "4b7f1202d708743d912e2a0e10930a5e5c6f9f8f"
 }

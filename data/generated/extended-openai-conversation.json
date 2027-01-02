@@ -11,7 +11,7 @@
     ],
     "domain": "extended_openai_conversation",
     "evidence": {
-      "commit": "4c0f22c99f06d0c9680d99d6c0489f4462cf08e7",
+      "commit": "7d29ffbc6b3b2434630d03918b2d978bcbefb2c4",
       "line": 19,
       "path": "custom_components/extended_openai_conversation/manifest.json",
       "repo": "jekalmin/extended_openai_conversation"
@@ -31,8 +31,8 @@
     "forks": 288,
     "license": "MIT",
     "open_issues": 136,
-    "pushed_at": "2027-01-01T12:08:27Z",
-    "stars": 1466
+    "pushed_at": "2027-01-02T10:25:13Z",
+    "stars": 1467
   },
-  "sha": "4c0f22c99f06d0c9680d99d6c0489f4462cf08e7"
+  "sha": "7d29ffbc6b3b2434630d03918b2d978bcbefb2c4"
 }

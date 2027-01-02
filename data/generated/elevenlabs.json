@@ -3,7 +3,7 @@
   "manifest": {
     "domain": "elevenlabs",
     "evidence": {
-      "commit": "7137228fc2ef035e69420b43caebebf3d2220d34",
+      "commit": "7c6096a9e7c9016eb8350cd17cd220a4ba620498",
       "line": 10,
       "path": "homeassistant/components/elevenlabs/manifest.json",
       "repo": "home-assistant/core"
@@ -20,11 +20,11 @@
   "repo_meta": {
     "archived": false,
     "default_branch": "dev",
-    "forks": 39631,
+    "forks": 39642,
     "license": "Apache-2.0",
-    "open_issues": 3966,
-    "pushed_at": "2027-01-01T12:46:06Z",
-    "stars": 93503
+    "open_issues": 3908,
+    "pushed_at": "2027-01-02T11:34:58Z",
+    "stars": 93542
   },
-  "sha": "7137228fc2ef035e69420b43caebebf3d2220d34"
+  "sha": "7c6096a9e7c9016eb8350cd17cd220a4ba620498"
 }

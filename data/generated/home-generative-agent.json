@@ -12,7 +12,7 @@
     ],
     "domain": "home_generative_agent",
     "evidence": {
-      "commit": "e3722376ca9a3ffb3e1f091caed10c5c74a83dfe",
+      "commit": "0b0f65a5e3ac195a77c3ff6b31634d8a6b4706b2",
       "line": 22,
       "path": "custom_components/home_generative_agent/manifest.json",
       "repo": "goruck/home-generative-agent"
@@ -47,14 +47,14 @@
     "default_branch": "main",
     "forks": 75,
     "license": "MIT",
-    "open_issues": 22,
-    "pushed_at": "2027-01-01T12:54:49Z",
+    "open_issues": 20,
+    "pushed_at": "2027-01-01T19:32:33Z",
     "stars": 395
   },
   "screenshot": {
-    "commit": "e3722376ca9a3ffb3e1f091caed10c5c74a83dfe",
+    "commit": "0b0f65a5e3ac195a77c3ff6b31634d8a6b4706b2",
     "source": "readme",
-    "url": "https://raw.githubusercontent.com/goruck/home-generative-agent/e3722376ca9a3ffb3e1f091caed10c5c74a83dfe/assets/create_automation.gif"
+    "url": "https://raw.githubusercontent.com/goruck/home-generative-agent/0b0f65a5e3ac195a77c3ff6b31634d8a6b4706b2/assets/create_automation.gif"
   },
-  "sha": "e3722376ca9a3ffb3e1f091caed10c5c74a83dfe"
+  "sha": "0b0f65a5e3ac195a77c3ff6b31634d8a6b4706b2"
 }
